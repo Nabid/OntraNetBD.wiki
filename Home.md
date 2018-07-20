@@ -1,4 +1,10 @@
 Welcome to the OntraNetBD wiki!
 
 For details:
-Contact: riyan@aiub.edu
+Contact: 
+
+Mir Riyanul Islam
+riyan@aiub.edu
+
+Nabid Imteaj
+nabid@aiub.edu
